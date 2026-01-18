@@ -1,0 +1,6 @@
+node_modules
+.env
+logs
+database.sqlite
+config/config.env
+config/*.env
