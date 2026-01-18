@@ -592,7 +592,7 @@ copies of the Software...
 
 **Chaitanya Ginnela**
 - **LinkedIn**: [linkedin.com/in/chaitanya-ginnela](https://www.linkedin.com/in/chaitanya-ginnela/)
-- **GitHub**: [@chaitu1130](https://github.com/vcr11)
+- **GitHub**: [@chaitu1130](https://github.com/Chaitanya1301)
 - **Email**: g.chaitu1130@gmail.com
 
 ### **About This Project**
